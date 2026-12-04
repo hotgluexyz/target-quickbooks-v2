@@ -59,7 +59,7 @@ class QuickbooksClient:
         self.access_token = self.auth_client.access_token
         self.refresh_token = self.auth_client.refresh_token
         self.config["refresh_token"] = self.refresh_token
-        self.logger.info("Updated refresh token: {}".format(self.refresh_token))
+        self.logger.info("Updated refresh token: ***{}".format(self.refresh_token[-5:]))
         self.config["access_token"] = self.access_token
         self.config["last_update"] = round(datetime.now().timestamp())
 
